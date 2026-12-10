@@ -6,6 +6,7 @@ to /output/entry.txt (1-160 characters, UTF-8).
 """
 
 LINE = (
+    # Standup in three beats: what shipped, what is in progress, what blocks.
     "Shipped one bug fix and three new bugs. "
     "Working on convincing CI my tests pass locally. "
     "Blocked: a human merged to main at 4:59pm on a Friday."
